@@ -1,0 +1,1 @@
+EMT &mdash; A Turing Machine Executor. Copyright &copy; 2019, Andrea Esposito. Released under the [GNU GPL v3 License](https://github.com/espositoandrea/Turing-Machine-Executor/blob/master/LICENSE).
