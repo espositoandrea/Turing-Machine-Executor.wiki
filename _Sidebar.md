@@ -1,6 +1,6 @@
 # Main Menu
 
 - Preliminary Definitions
-  - [The Turing Machine](The-Machine.md)
-  - [The Executor](The-Executor.md)
+  - [The Turing Machine](The-Machine)
+  - [The Executor](The-Executor)
 - The Source Code
