@@ -18,11 +18,22 @@ python --version
 ## Downloading and Starting
 
 1. Download the [latest release](http://github.com/espositoandrea/Turing-Machine-Executor/releases/latest) and unzip it.
-2. Open your favorite console in the folder that contains the unzipped files
+2. Open your favorite console in the folder that contains the unzipped files and run
+
+    ```shell
+    python setup.py install
+    ```
+
 3. Type the following command to start the executor:
 
     ```shell
-    python emt
+    emt
+    ```
+
+    Or, as an alternative:
+
+    ```shell
+    turing-machine-executor
     ```
 
 ## Using EMT
@@ -30,11 +41,11 @@ python --version
 The executor will prompt you to insert the machine using this method:
 
 1. It will ask for the alphabet of the machine.
-   1. **:warning: NOTE:** the first symbol that you insert will be considered as the _blank_ (_&lambda;_) symbol (see the [Turing Machine's definition](The-Machine#formal-definition) for more information).
-   2. **:heavy_exclamation_mark: WARNING:** duplicates are _not_ managed in any way. The Executor behaviour is unpredicted.
+   1. **NOTE:** the first symbol that you insert will be considered as the _blank_ (_&lambda;_) symbol (see the [Turing Machine's definition](The-Machine#formal-definition) for more information).
+   2. **:warning: WARNING:** duplicates are _not_ managed in any way. The Executor behaviour is unpredicted.
 2. It will ask for the list of states
-   1. **:warning: NOTE:** the first state that you insert will be considered as the _initial state_ (see the [Turing Machine's definition](The-Machine#formal-definition) for more information).
-   2. **:warning: NOTE:** duplicates will be ignored (if a _state_ is inserted more than once, only the first one inserted will be considered).
+   1. **NOTE:** the first state that you insert will be considered as the _initial state_ (see the [Turing Machine's definition](The-Machine#formal-definition) for more information).
+   2. **NOTE:** duplicates will be ignored (if a _state_ is inserted more than once, only the first one inserted will be considered).
 3. Once all the states are inserted, it will ask to mark the _halting states_.
    1. Note that the machine will stop as soon as an halting state is reached.
 4. It will ask for the machine's program in the following way: for each combination of symbol and state, it will ask for a triplet _(s, d, q)_, where:
