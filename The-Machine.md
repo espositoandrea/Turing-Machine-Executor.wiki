@@ -1,7 +1,13 @@
+# The Turing Machine<!-- omit in toc -->
 
+## Table of Contents<!-- omit in toc -->
+
+- [Formal Definition](#formal-definition)
+
+## Formal Definition
 
 One of the main classes of this app is the class `Machine`, that is the Turing Machine representation.
-    
+
 A Turing Machine _M_ is defined as a 7-tuple:
 
 _M = (Q, S, &lambda;, I, &delta; q<sub>0</sub>, F)_
