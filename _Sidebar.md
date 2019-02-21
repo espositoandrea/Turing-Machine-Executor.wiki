@@ -4,4 +4,4 @@
   - [The Turing Machine](The-Machine)
   - [The Executor](The-Executor)
 - The Software
-  - [How To](How-To)
+  - [How To Use EMT](How-To-Use-EMT)

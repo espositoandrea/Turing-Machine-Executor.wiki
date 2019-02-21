@@ -1,13 +1,11 @@
-# How To Use EMT<!-- omit in toc -->
-
-## Table of Contents<!-- omit in toc -->
+# Table of Contents<!-- omit in toc -->
 
 - [Preliminary](#preliminary)
 - [Downloading and Starting](#downloading-and-starting)
 - [Using EMT](#using-emt)
-- [Command Line Arguments](#command-line-arguments)
+  - [Command Line Arguments](#command-line-arguments)
 
-## Preliminary
+# Preliminary
 
 Make sure that you have installed Python 3.7+ and that its location is available in the Path variable of your system. To check for it, run the following command in your favorite console:
 
@@ -15,7 +13,7 @@ Make sure that you have installed Python 3.7+ and that its location is available
 python --version
 ```
 
-## Downloading and Starting
+# Downloading and Starting
 
 1. Download the [latest release](http://github.com/espositoandrea/Turing-Machine-Executor/releases/latest) and unzip it.
 2. Open your favorite console in the folder that contains the unzipped files and run
@@ -36,7 +34,7 @@ python --version
     turing-machine-executor
     ```
 
-## Using EMT
+# Using EMT
 
 The executor will prompt you to insert the machine using this method:
 

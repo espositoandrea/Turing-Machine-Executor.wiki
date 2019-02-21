@@ -1,5 +1,3 @@
-# The EMT wiki
-
 Welcome to the EMT wiki!
 
 Here you can get more information on the app and on its source code.
@@ -11,10 +9,10 @@ This wiki can be subdivided in two parts:
 
 The two parts are then splitted in various files. They are accessible through the sidebar or using the following menu.
 
-## Main Menu
+# Main Menu
 
 - Preliminary Definitions
   - [The Turing Machine](The-Machine)
   - [The Executor](The-Executor)
 - The Software
-  - [How To](How-To)
+  - [How To Use EMT](How-To-Use-EMT)
