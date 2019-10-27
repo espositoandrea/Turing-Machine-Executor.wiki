@@ -1,5 +1,6 @@
 # Main Menu
 
+- [Home](Home)
 - Preliminary Definitions
   - [The Turing Machine](The-Machine)
   - [The Executor](The-Executor)
